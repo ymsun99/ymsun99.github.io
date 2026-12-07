@@ -33,7 +33,7 @@
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title"><a href="https://arxiv.org/pdf/2603.03531">Role-Aware Conditional Inference for Spatiotemporal Ecosystem Carbon Flux Prediction</a></div>
     <div class="author"><strong>Yiming Sun</strong>, Runlong Yu, Rongchao Dong, Shuo Chen, Licheng Liu, Youmi Oh, Qianlai Zhuang, Yiqun Xie, Xiaowei Jia</div>
-    <div class="periodical"><em>arXiv preprint arXiv:2603.03531.</em></div>
+    <div class="periodical"><em>AAAI Conference on Artificial Intelligence (AAAI) 2027, AI for Social Impact Track.</em></div>
     <div class="links">
       <a href="https://arxiv.org/pdf/2603.03531" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
     </div>
@@ -46,7 +46,7 @@
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title"><a href="https://arxiv.org/abs/2608.19447">Quantifying Event Impacts on Time Series via Multiscale Contrastive Learning</a></div>
     <div class="author"><strong>Yiming Sun</strong>, Shengyu Chen, Zhengzhang Chen, Haoyu Wang, Xiaowei Jia, Haifeng Chen</div>
-    <div class="periodical"><em>ACM International Conference on Information and Knowledge Management (CIKM).</em></div>
+    <div class="periodical"><em>ACM International Conference on Information and Knowledge Management (CIKM) 2026.</em></div>
     <div class="links">
       <a href="https://arxiv.org/abs/2608.19447" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
     </div>
@@ -59,7 +59,7 @@
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title"><a href="https://arxiv.org/pdf/2603.07305">Retrieval-Augmented Multi-scale Framework for County-Level Crop Yield Prediction Across Large Regions</a></div>
     <div class="author"><strong>Yiming Sun</strong>, Qi Cheng, Licheng Liu, Runlong Yu, Yiqun Xie, Xiaowei Jia</div>
-    <div class="periodical"><em>SIAM International Conference on Data Mining (SDM).</em></div>
+    <div class="periodical"><em>SIAM International Conference on Data Mining (SDM) 2026.</em></div>
     <div class="links">
       <a href="https://arxiv.org/pdf/2603.07305" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
     </div>
@@ -72,7 +72,7 @@
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title"><a href="https://arxiv.org/pdf/2604.17149">FlowRefiner: Flow Matching-Based Iterative Refinement for 3D Turbulent Flow Simulation</a></div>
     <div class="author">Yilong Dai, <strong>Yiming Sun</strong>, Yiheng Chen, Shengyu Chen, Xiaowei Jia, Runlong Yu</div>
-    <div class="periodical"><em>SIAM International Conference on Data Mining (SDM).</em></div>
+    <div class="periodical"><em>SIAM International Conference on Data Mining (SDM) 2026.</em></div>
     <div class="links">
       <a href="https://arxiv.org/pdf/2604.17149" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
     </div>
